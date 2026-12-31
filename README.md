@@ -5,7 +5,7 @@ The idea comes from clonesite.dev/p/joseph-badiger. No code, text or pictures we
 
 - Preview: `npm run serve`, then open http://localhost:8790
 - Rebuild after changing anything in `src/`: `npm install` once, then `npm run build`
-- Publish: upload the `site/` folder to any static host. Nothing else is needed.
+- Publish: push to `main`. GitHub Pages then serves `site/` at https://mrahul19.github.io/portfolio-3d/
 
 | To change | Edit |
 |---|---|
