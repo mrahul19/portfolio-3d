@@ -1,0 +1,16 @@
+{
+  "name": "rahul-mistry-portfolio-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "glyphs": "node scripts/glyphs.mjs",
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=site/site.js",
+    "serve": "python -m http.server 8790 --directory site"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "fontkit": "^3.1.1",
+    "three": "^0.188.0"
+  }
+}

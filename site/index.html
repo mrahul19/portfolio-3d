@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rahul Mistry. Monitoring, cloud and automation.</title>
+<meta name="description" content="Rahul Mistry runs monitoring and cloud platforms. A portfolio you walk into: 4,500 lights, a move to Azure, backups that come back, nine years of work and twelve certificates.">
+<meta name="theme-color" content="#ffc42e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <nav aria-label="Main">
+    <a href="#hello">Me</a>
+    <a href="#alerts">Work</a>
+    <a href="#y2017">Career</a>
+    <a href="#certs">Certificates</a>
+    <a href="#end">Contact</a>
+  </nav>
+  <button type="button" class="btn" data-quick>Quick read</button>
+</header>
+
+<main>
+  <section id="top" style="--len:150">
+    <div class="panel front">
+      <h1>Rahul Mistry</h1>
+      <p class="lead">I run the monitoring that tells you when something breaks.</p>
+      <p class="cue">Scroll to go behind it</p>
+    </div>
+  </section>
+
+  <section id="front" style="--len:150">
+    <div class="panel right low">
+      <h2>This is the part people see.</h2>
+      <p>When my work goes well, it looks like this. Calm.</p>
+    </div>
+  </section>
+
+  <section id="back" style="--len:170">
+    <div class="panel left low">
+      <h2>The work is back here.</h2>
+      <p>Come in.</p>
+    </div>
+  </section>
+
+  <section id="hello" style="--len:190">
+    <div class="panel door">
+      <h2>Hi, I’m Rahul.</h2>
+      <p>More than 4,500 network devices report to the platform I run at Levi Strauss &amp; Co. Here is a light for 4,500 of them.</p>
+    </div>
+  </section>
+
+  <section id="red" style="--len:190">
+    <div class="panel door">
+      <h2>Some go red.</h2>
+      <p>My job is to see it early, find the cause and get it back to normal. I’ve done that for 9 years, 8 of them with SolarWinds.</p>
+    </div>
+  </section>
+
+  <section id="alerts" style="--len:200">
+    <div class="panel left">
+      <h2>Too many alerts hide the real one.</h2>
+      <p>I put Dynatrace on 300+ hosts. It groups related alerts and points to the cause, so we spot problems 40% sooner.</p>
+    </div>
+  </section>
+
+  <section id="ticket" style="--len:230">
+    <div class="panel left">
+      <h2>Now the alert writes the ticket.</h2>
+      <p>SolarWinds opens it in ServiceNow by itself, which cut the manual work by 40%. I also built a prototype where Azure OpenAI drafts the summary and the next steps.</p>
+    </div>
+  </section>
+
+  <section id="move" style="--len:300">
+    <div class="panel top">
+      <h2>We moved to Azure with the lights on.</h2>
+      <p>I led the move of the whole SolarWinds platform, servers and databases. Downtime: zero.</p>
+    </div>
+  </section>
+
+  <section id="storage" style="--len:190">
+    <div class="panel left">
+      <h2>All that data needs a home.</h2>
+      <p>At Levi’s that means NetApp, Infinidat and Nasuni. I monitor the storage and see that it’s backed up.</p>
+    </div>
+  </section>
+
+  <section id="backup" style="--len:330">
+    <div class="panel left">
+      <h2>And a copy, in case.</h2>
+      <p>I run Commvault, on site and in the cloud, plus Azure Backup. If something goes missing, the copy has to be there.</p>
+    </div>
+  </section>
+
+  <section id="y2017" style="--len:170">
+    <div class="panel left">
+      <h2>First, the network.</h2>
+      <p class="job">Network and Security Administrator, Wipro</p>
+      <p>Routers, switches, firewalls and VPN tunnels.</p>
+    </div>
+  </section>
+
+  <section id="y2018" style="--len:170">
+    <div class="panel left">
+      <h2>Then, watching all of it.</h2>
+      <p class="job">Technical Lead, Cognizant</p>
+      <p>Monitoring for 5,000+ servers, devices and applications around the world. I also led the patching move that took a cycle from 5 days to under 24 hours.</p>
+    </div>
+  </section>
+
+  <section id="y2023" style="--len:170">
+    <div class="panel left">
+      <h2>Then, less by hand.</h2>
+      <p class="job">Senior Analyst, Levi Strauss &amp; Co.</p>
+      <p>Terraform, Ansible and release pipelines for the monitoring itself. Deployments got 60% faster.</p>
+    </div>
+  </section>
+
+  <section id="y2026" style="--len:170">
+    <div class="panel left">
+      <h2>Now I run the platform.</h2>
+      <p class="job">Platform Specialist, Levi Strauss &amp; Co.</p>
+      <p>Promoted in July 2026. Monitoring systems and cloud operations.</p>
+    </div>
+  </section>
+
+  <section id="certs" style="--len:290">
+    <div class="panel left high">
+      <h2>12 certificates since 2020.</h2>
+      <p>The higher it hangs, the newer it is. Give them a push.</p>
+    </div>
+  </section>
+
+  <section id="drill" style="--len:210">
+    <div class="panel left">
+      <h2>Please leave this button alone.</h2>
+      <p id="drill-text" aria-live="polite">It sets off every alarm in the building.</p>
+      <button type="button" class="btn big" id="press">Press it anyway</button>
+    </div>
+  </section>
+
+  <section id="end" style="--len:260">
+    <div class="panel finale">
+      <h2>Write to me</h2>
+      <p class="links">
+        <a class="btn big" href="mailto:rahul.mistry27@gmail.com">rahul.mistry27@gmail.com</a>
+        <a class="btn big" href="https://www.linkedin.com/in/mrahul27" rel="me">LinkedIn</a>
+        <a class="btn big" href="#top">Back to the front</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<dialog id="quick" aria-labelledby="quick-h">
+  <div class="sheet">
+    <button type="button" class="btn close" data-close>Close</button>
+    <h2 id="quick-h">Rahul Mistry, the quick read</h2>
+    <p class="intro">Observability and cloud infrastructure engineer. 9 years in IT infrastructure, 8+ in monitoring, 4.5 in Azure. Based in Mumbai, India.</p>
+
+    <h3>Experience</h3>
+    <dl class="jobs">
+      <dt>2026 to now</dt><dd><b>Platform Specialist, Levi Strauss &amp; Co.</b> Runs SolarWinds for 4,500+ network devices, SCOM for the server estate, Dynatrace and New Relic for applications, and patching through Azure Update Manager and Azure Arc. Looks after backups with Commvault, on site and in the cloud, and Azure Backup, across NetApp, Infinidat and Nasuni storage.</dd>
+      <dt>2023 to 2026</dt><dd><b>Senior Analyst, Levi Strauss &amp; Co.</b> Moved SolarWinds to Azure with zero downtime. Dynatrace on 300+ hosts, detection 40% faster. ServiceNow integration, 40% less manual work. Pipelines for monitoring, deployments 60% faster.</dd>
+      <dt>2018 to 2023</dt><dd><b>Technical Lead, Cognizant.</b> Monitoring for 5,000+ servers, devices, databases and applications for global clients. Fix time down 35% with AppDynamics, alert volume down 30%. Patch cycle from 5 days to under 24 hours.</dd>
+      <dt>2017 to 2018</dt><dd><b>Network and Security Administrator, Wipro.</b> Cisco routers and switches, Fortinet firewalls, VPNs and VLANs.</dd>
+    </dl>
+
+    <h3>Project</h3>
+    <p><b>Agentic RAG Knowledge Assistant.</b> Several AI agents search a set of documents and write an answer from them. Built with Python, OpenAI API, ChromaDB, Streamlit and Docker for my postgraduate programme.</p>
+
+    <h3>Tools</h3>
+    <dl class="jobs">
+      <dt>Monitoring</dt><dd>SolarWinds, Dynatrace, New Relic, AppDynamics, Datadog, Splunk, Prometheus, Grafana, Nagios, SCOM</dd>
+      <dt>Cloud</dt><dd>Azure, Azure Monitor, Log Analytics, Azure Arc, Entra ID, Azure SQL MI, AWS, Google Cloud</dd>
+      <dt>Backup and storage</dt><dd>Commvault, Azure Backup, NetApp, Infinidat, Nasuni</dd>
+      <dt>Automation</dt><dd>Terraform, Ansible, PowerShell, Python, GitHub Actions, Jenkins, Harness, Power Automate</dd>
+      <dt>AI</dt><dd>Azure OpenAI, Dynatrace Davis AI, RAG, LangChain, LangGraph, CrewAI, ChromaDB</dd>
+      <dt>Infrastructure</dt><dd>Windows Server, Linux, VMware, Cisco, Fortinet, Aruba, ServiceNow, Power BI</dd>
+    </dl>
+
+    <h3>Certificates and programmes</h3>
+    <ul class="certs" id="cert-list"></ul>
+
+    <h3>Education</h3>
+    <p>B.Tech, Computer Science Engineering. Techno India University, Kolkata, 2017.</p>
+
+    <h3>Contact</h3>
+    <p><a href="mailto:rahul.mistry27@gmail.com">rahul.mistry27@gmail.com</a><br><a href="https://www.linkedin.com/in/mrahul27">linkedin.com/in/mrahul27</a></p>
+  </div>
+</dialog>
+<script src="site.js"></script>
+</body>
+</html>
